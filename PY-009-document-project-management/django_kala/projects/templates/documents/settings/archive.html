@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% load i18n static kala_tags %}
+
+{% block search_bar %}
+    {% include 'projects/includes/project_search_bar.html' %}
+{% endblock %}
+
+{% block content %}
+   {% include 'documents/includes/header.html' %}
+
+    <div class="ui two column grid container">
+        {% include 'documents/includes/sidebar.html' %}
+
+        <div class="twelve wide column">
+           <form class="ui form" method="post">
+                {% csrf_token %}
+                <div class="field">
+                    <label>{% trans 'Re-enter documents name to archive the document' %}</label>
+                    <input id="projectName" type="text" name="documentName" placeholder="Document Name" required>
+                </div>
+                  <div class="ui error message"></div>
+                <div class="ui submit button primary">{% trans 'Archive document' %}</div>
+            </form>
+        </div>
+    </div>
+{% endblock content %}
+
+{% block scripts %}
+<script>
+        $('.ui.form')
+            .form({
+                fields: {
+                    projectName: {
+                        rules: [
+                            {
+                                type: 'isExactly[{{ document.name }}]',
+                                prompt: 'You must enter the document name as it appears in the application.'
+                            }
+                        ]
+                    }
+                }
+            })
+        ;
+    </script>
+{% endblock scripts %}

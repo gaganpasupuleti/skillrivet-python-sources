@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-006",
+  "project_name": "Social Networking Application",
+  "source_repository": "https://github.com/miguelgrinberg/flasky",
+  "source_branch": "master",
+  "source_commit": "3beedd640b9146b0bd65c8c2ecf402b01798bc33",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

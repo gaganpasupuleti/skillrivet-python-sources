@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block content %}
+    <div class="repo ribbon">
+        <div class="ui container">
+            <div class="ui big breadcrumb">
+                <h2 class="section">{% trans 'Organizations' %}</h2>
+            </div>
+        </div>
+        <div class="ui divider"></div>
+    </div>
+
+    <div class="ui container">
+        {% if can_create %}
+            <div class="repo title">
+                <a class="ui positive compact icon button" href="{% url 'organizations:new_organization' %}">
+                    + {% trans 'New organization' %}
+                </a>
+            </div>
+            <div class="ui divider">
+            </div>
+        {% endif %}
+
+        <div class="ui container">
+            {% if messages %}
+                <div class="ui success message">
+                    <i class="close icon"></i>
+                    <ul class="messages" style="margin-top: 0">
+                        {% for message in messages %}
+                            <li{% if message.tags %} class="{{ message.tags }}"{% endif %}>{{ message }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            {% endif %}
+
+            <div class="ui cards">
+                {% for organization in organizations %}
+                    <div class="ui card">
+                        <div class="content">
+                            <a class="header" style="word-wrap: break-word;"
+                               href="{% url 'organizations:organization' organization.pk %}">{{ organization.name }}</a>
+                            <div class="meta">
+                            </div>
+                        </div>
+                    </div>
+                    {% empty %}
+                    <div class="ui container">{% trans 'There are no organizations. Please add one with the button above.' %}</div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+{% endblock content %}

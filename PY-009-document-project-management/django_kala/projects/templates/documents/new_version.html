@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% load i18n static kala_tags %}
+
+{% block search_bar %}
+    {% include 'projects/includes/project_search_bar.html' %}
+{% endblock %}
+
+{% block content %}
+    {% include 'documents/includes/header.html' %}
+
+    <div class="ui one column grid container">
+        <div class="twelve wide column">
+            <div class="repo ribbon">
+                <div class="ui container">
+                    <div class="ui big breadcrumb">
+                        <h2 class="active section">{% blocktrans %}New Version{% endblocktrans %}
+                        </h2>
+                    </div>
+                </div>
+                <div class="ui divider"></div>
+            </div>
+
+            <form class="ui form {% if form.errors %}error{% endif %}" enctype="multipart/form-data" method="post">
+                {% csrf_token %}
+                <div class="field">
+                    <label>{{ form.file.label }}</label>
+                    {{ form.file }}
+                    {% if form.file.errors %}
+                    <div class="ui error message">
+                        {{ form.file.errors }}
+                    </div>
+                    {% endif %}
+                </div>
+                <div class="field">
+                    <label>{{ form.description.label }}</label>
+                    {{ form.description }}
+                    {% if form.description %}
+                    <div class="ui error message">
+                        {{ form.description.errors }}
+                    </div>
+                    {% endif %}
+                </div>
+                <button id="submit-button" class="ui button primary" type="submit">{% trans 'Create version' %}</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="ui basic modal">
+        <div class="ui icon header">
+            <i class="organization icon"></i>
+            {% trans 'Uploading document' %}
+        </div>
+        <div class="content">
+            <p>{% trans 'Please wait while your document is being uploaded' %}</p>
+        </div>
+    </div>
+{% endblock %}

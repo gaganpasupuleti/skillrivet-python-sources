@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-007",
+  "project_name": "Blog Management",
+  "source_repository": "https://github.com/bgtti/blog_flask",
+  "source_branch": "main",
+  "source_commit": "c8b9963973c2942fee156ea57b05a33338649a95",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-010",
+  "project_name": "Advanced E-Commerce",
+  "source_repository": "https://github.com/django-oscar/django-oscar",
+  "source_branch": "master",
+  "source_commit": "a5ed3c9c17d4cf6ee18aa9795b493172416ab68b",
+  "license_file": "LICENSE",
+  "license": "BSD (variant)",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

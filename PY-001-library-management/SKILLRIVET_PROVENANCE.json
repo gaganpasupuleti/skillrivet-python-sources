@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-001",
+  "project_name": "Library Management",
+  "source_repository": "https://github.com/saad-kanani/Flask-Library-Management",
+  "source_branch": "main",
+  "source_commit": "ebd1b9fcaa5a3be01cec8b827d33c9c636f87bfd",
+  "license_file": "LICENSE.txt",
+  "license": "MIT",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

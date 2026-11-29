@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-003",
+  "project_name": "Hospital Management",
+  "source_repository": "https://github.com/ghtsean/Hospital-Management-System",
+  "source_branch": "main",
+  "source_commit": "8eeab763543435ba11bed4e1fde9180e546f691d",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

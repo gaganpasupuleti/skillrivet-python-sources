@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-004",
+  "project_name": "Expense Tracker",
+  "source_repository": "https://github.com/aakashnath/expense-tracker",
+  "source_branch": "main",
+  "source_commit": "09f5cbe02d7f876a4d62a1d4a08fcfe0e2a74db0",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

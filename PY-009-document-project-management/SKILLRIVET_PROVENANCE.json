@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-009",
+  "project_name": "Document and Project Management",
+  "source_repository": "https://github.com/bgroff/kala-app",
+  "source_branch": "main",
+  "source_commit": "b38562ea93bf4b4790087ac0ee12be00de7cd2cd",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-005",
+  "project_name": "E-Commerce Platform",
+  "source_repository": "https://github.com/snipher-marube/django-ecommerce",
+  "source_branch": "main",
+  "source_commit": "d614aa9b13e7b76592eebd22cf2e724fc3610952",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

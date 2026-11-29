@@ -1,0 +1,13 @@
+{
+  "project_id": "PY-008",
+  "project_name": "IT Asset Management",
+  "source_repository": "https://github.com/nicoleman0/ITAM-Portal",
+  "source_branch": "main",
+  "source_commit": "63150db7d24c26af43b6852580ca514088f17cbe",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_verified": true,
+  "acquisition_date": "2026-11-29",
+  "import_method": "git archive HEAD",
+  "submodule_lfs_notes": []
+}

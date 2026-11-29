@@ -1,0 +1,917 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-08-16 04:13+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Bryce Groff <brycegroff@gmail.com>, 2018\n"
+"Language-Team: Spanish (https://www.transifex.com/kala/teams/10196/es/)\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: api/v1/projects/views.py:54 projects/views/projects/invite_user.py:48
+#: projects/views/projects/project.py:81 projects/views/projects/project.py:127
+msgid "You do not have permission to view this project."
+msgstr "No tiene permiso de ver este proyecto. "
+
+#: auth/forms/invite_user.py:7 auth/templates/accounts/settings/avatar.html:33
+#: auth/templates/accounts/settings/details.html:37
+#: projects/forms/invite_user.py:11
+msgid "User"
+msgstr "Usuario"
+
+#: auth/forms/invite_user.py:7 projects/forms/invite_user.py:11
+msgid "Admin"
+msgstr "Administrador"
+
+#: auth/forms/settings/avatar.py:16
+msgid "The image provided was not readable"
+msgstr "La imagen no es legible"
+
+#: auth/forms/settings/avatar.py:18
+#, python-brace-format
+msgid "The image must be a JPEG, PNG or GIF, found {0}"
+msgstr "La imagen debe ser JPEG, PNG o GIF,  {0} encontradas"
+
+#: auth/models.py:30
+msgid "email address"
+msgstr "correo electrónico"
+
+#: auth/templates/accounts/settings/avatar.html:8
+#: auth/templates/accounts/settings/avatar.html:19
+#: auth/templates/accounts/settings/details.html:8 auth/templates/users.html:9
+#: auth/templates/users.html:18 django_kala/templates/base.html:128
+msgid "Users"
+msgstr "Usuarios"
+
+#: auth/templates/accounts/settings/avatar.html:23
+#: auth/templates/accounts/settings/details.html:27
+#: organizations/templates/organizations/invite_user.html:21
+#: organizations/templates/organizations/settings/details.html:21
+#: organizations/templates/organizations/settings/manage_access.html:21
+#: projects/templates/documents/document.html:32
+#: projects/templates/documents/invite_user.html:35
+#: projects/templates/documents/settings/archive.html:31
+#: projects/templates/documents/settings/details.html:31
+#: projects/templates/documents/settings/manage_access.html:32
+#: projects/templates/projects/invite_user.html:32
+#: projects/templates/projects/project.html:32
+#: projects/templates/projects/settings/archive.html:32
+#: projects/templates/projects/settings/categories.html:27
+#: projects/templates/projects/settings/details.html:32
+#: projects/templates/projects/settings/edit_category.html:32
+#: projects/templates/projects/settings/manage_access.html:32
+#: projects/templates/projects/settings/new_category.html:32
+#: projects/templates/projects/settings/transfer_ownership.html:27
+msgid "Settings"
+msgstr "Ajustes"
+
+#: auth/templates/accounts/settings/avatar.html:35
+#: auth/templates/accounts/settings/details.html:39
+#: organizations/templates/organizations/settings/details.html:33
+#: organizations/templates/organizations/settings/manage_access.html:33
+#: projects/templates/documents/settings/archive.html:45
+#: projects/templates/documents/settings/details.html:45
+#: projects/templates/documents/settings/manage_access.html:45
+#: projects/templates/projects/settings/archive.html:44
+#: projects/templates/projects/settings/categories.html:39
+#: projects/templates/projects/settings/details.html:44
+#: projects/templates/projects/settings/edit_category.html:44
+#: projects/templates/projects/settings/manage_access.html:44
+#: projects/templates/projects/settings/new_category.html:44
+#: projects/templates/projects/settings/transfer_ownership.html:39
+msgid "Details"
+msgstr "Detalles"
+
+#: auth/templates/accounts/settings/avatar.html:36
+#: auth/templates/accounts/settings/details.html:40
+msgid "Avatar"
+msgstr "Avatar"
+
+#: auth/templates/accounts/settings/avatar.html:77
+msgid "Update avatar"
+msgstr "Actualizar avatar"
+
+#: auth/templates/accounts/settings/details.html:134
+#: organizations/templates/organizations/settings/details.html:140
+#: projects/templates/documents/settings/details.html:99
+#: projects/templates/projects/settings/details.html:109
+msgid "Update details"
+msgstr "Actualizar detalles "
+
+#: auth/templates/invite_user.html:8
+#: organizations/templates/organizations/invite_user.html:17
+#: organizations/templates/organizations/invite_user.html:31
+#: organizations/templates/organizations/settings/details.html:17
+#: organizations/templates/organizations/settings/manage_access.html:17
+#: projects/templates/documents/document.html:26
+#: projects/templates/documents/invite_user.html:29
+#: projects/templates/documents/settings/archive.html:26
+#: projects/templates/documents/settings/details.html:26
+#: projects/templates/documents/settings/manage_access.html:27
+#: projects/templates/projects/invite_user.html:28
+#: projects/templates/projects/invite_user.html:45
+#: projects/templates/projects/project.html:28
+#: projects/templates/projects/settings/archive.html:28
+#: projects/templates/projects/settings/categories.html:23
+#: projects/templates/projects/settings/details.html:28
+#: projects/templates/projects/settings/edit_category.html:28
+#: projects/templates/projects/settings/manage_access.html:28
+#: projects/templates/projects/settings/new_category.html:28
+#: projects/templates/projects/settings/transfer_ownership.html:23
+msgid "Invite User"
+msgstr "Invitar Usuario"
+
+#: auth/templates/kala/email/invite_document.txt:2
+#: auth/templates/kala/email/invite_organization.txt:2
+#: auth/templates/kala/email/invite_project.txt:2
+#: auth/templates/kala/email/invite_user.txt:2
+msgid ""
+"You have been invited to collaborate! Please click the link below to "
+"activate your account with Kala."
+msgstr ""
+"Ha sido invitado/a para colaborar! Por favor, utilice el enlace para activar "
+"su cuenta con Kala."
+
+#: auth/templates/kala/email/invite_document.txt:5
+#: auth/templates/kala/email/invite_organization.txt:5
+#: auth/templates/kala/email/invite_project.txt:5
+#: auth/templates/kala/email/invite_user.txt:5
+#, python-format
+msgid ""
+"\n"
+"-------\n"
+"If you did not initiate this action, please contact the Kala admins at the "
+"email below.\n"
+"Do NOT reply to this message as this email address does not accept incoming "
+"email.\n"
+"\n"
+"Website:  https://%(application_url)s\n"
+"Email:  %(help_email)s@%(application_url)s\n"
+msgstr ""
+"\n"
+"-------\n"
+"Si usted no ha iniciado esta acción, por favor contactar a los "
+"administradores en el correo electrónico que aparece abajo.\n"
+"NO responda a este correo, ya que esta dirección no acepta correos "
+"entrantes.\n"
+"\n"
+"Sitio Wen:  https://%(application_url)s\n"
+"Correo electrónico:  %(help_email)s@%(application_url)s\n"
+
+#: auth/templates/login.html:133
+msgid "Email"
+msgstr "Correo"
+
+#: auth/templates/login.html:141
+msgid "Password"
+msgstr "Contraseña"
+
+#: auth/templates/login.html:145
+msgid "Login"
+msgstr "iniciar sesión"
+
+#: auth/templates/login.html:156
+msgid "Could not authenticate with your email and password."
+msgstr "No se pudo autenticar su correo y contraseña."
+
+#: auth/templates/registration/password_reset_complete.html:98
+msgid "Your password has been set.  You may go ahead and log in now."
+msgstr "Su contraseña ha sido agregada. Ya puede iniciar sesión."
+
+#: auth/templates/registration/password_reset_complete.html:100
+msgid "Log in"
+msgstr "Iniciar sesión"
+
+#: auth/templates/registration/password_reset_confirm.html:96
+msgid ""
+"Please enter your new password twice so we can verify you typed it in "
+"correctly."
+msgstr ""
+"Por favor ingrese su nueva contraseña dos veces para verificar que la haya "
+"ingresado correctamente."
+
+#: auth/templates/registration/password_reset_confirm.html:103
+msgid "New password:"
+msgstr "Nueva contraseña:"
+
+#: auth/templates/registration/password_reset_confirm.html:108
+msgid "Confirm password:"
+msgstr "Confirme contraseña:"
+
+#: auth/templates/registration/password_reset_confirm.html:111
+msgid "Change my password"
+msgstr "Cambiar mi contraseña "
+
+#: auth/templates/registration/password_reset_confirm.html:116
+msgid ""
+"The password reset link was invalid, possibly because it has already been "
+"used.  Please request a new password reset."
+msgstr ""
+"El enlace para reiniciar contraseña es inválido, posiblemente porque ya fue "
+"usado. Por favor pida reiniciar su contraseña de nuevo."
+
+#: auth/templates/users.html:33 django_kala/templates/search.html:51
+#: projects/templates/projects/project.html:84
+msgid "Filter"
+msgstr "Filtrar"
+
+#: auth/templates/users.html:45
+msgid "Choose display options"
+msgstr "Escoja opciones de exposición"
+
+#: auth/templates/users.html:47 projects/templates/projects/project.html:101
+msgid "Sort"
+msgstr "Ordenar"
+
+#: auth/templates/users.html:51 django_kala/templates/search.html:69
+#: projects/templates/projects/project.html:105
+msgid "Alphabetically"
+msgstr "Alfabéticamente"
+
+#: auth/templates/users.html:54
+#: organizations/templates/organizations/settings/details.html:31
+#: organizations/templates/organizations/settings/manage_access.html:31
+msgid "Organization"
+msgstr "Organización"
+
+#: auth/templates/users.html:62
+#: organizations/templates/organizations/invite_user.html:87
+#: projects/templates/projects/invite_user.html:101
+msgid "Invite user"
+msgstr "Invitar Usuario"
+
+#: auth/templates/users.html:92
+msgid "There are no users."
+msgstr "No existen usuarios."
+
+#: auth/views/invite_user.py:35 organizations/views/invite_user.py:55
+#: projects/views/documents/invite_user.py:63
+#: projects/views/projects/invite_user.py:74
+msgid "Invitation to collaborate"
+msgstr "Invite a colaborar"
+
+#: auth/views/invite_user.py:36 organizations/views/invite_user.py:56
+#: projects/views/documents/invite_user.py:64
+#: projects/views/projects/invite_user.py:75
+msgid "The invitation has been sent."
+msgstr "La invitación ha sido enviada."
+
+#: auth/views/settings/avatar.py:31 auth/views/settings/details.py:26
+msgid "You do not have permission to edit this user."
+msgstr "No tiene permiso de editar a este usuario."
+
+#: auth/views/settings/avatar.py:51
+msgid "The avatar has been updated."
+msgstr "El acatar ha sido actualizado."
+
+#: auth/views/settings/details.py:34
+msgid "The user has been updated."
+msgstr "El usuario ha sido actualizado."
+
+#: django_kala/templates/403.html:4
+msgid "You do not have permission to access this resource."
+msgstr "No tiene permiso de acceder este recurso."
+
+#: django_kala/templates/404.html:4
+msgid "Sorry, we could not find what you were looking for."
+msgstr "Perdón, no pudimos encontrar lo que buscas."
+
+#: django_kala/templates/500.html:4
+msgid ""
+"Sorry, something is not right. We have contacted the admins, they should be "
+"fixing the problem soon."
+msgstr ""
+"Perdón, algo no está bien. Hemos contactado a los administradores y lo "
+"arreglarán pronto."
+
+#: django_kala/templates/base.html:12
+msgid "Kala Document Management"
+msgstr "Kala Manejo de Dcoumentos"
+
+#: django_kala/templates/base.html:74
+msgid "Create new..."
+msgstr "Crear nuevo..."
+
+#: django_kala/templates/base.html:80
+#: organizations/templates/organizations/organizations.html:18
+msgid "New organization"
+msgstr "Nueva organización"
+
+#: django_kala/templates/base.html:81
+#: projects/templates/projects/projects.html:19
+msgid "New project"
+msgstr "Nuevo proyecto"
+
+#: django_kala/templates/base.html:85
+msgid "This organization"
+msgstr "Esta organización"
+
+#: django_kala/templates/base.html:86 django_kala/templates/base.html:92
+msgid "Invite someone"
+msgstr "Invite a alguien"
+
+#: django_kala/templates/base.html:90
+msgid "This project"
+msgstr "Este proyecto"
+
+#: django_kala/templates/base.html:91 django_kala/templates/search.html:79
+#: projects/templates/projects/project.html:116
+msgid "New document"
+msgstr "Nuevo documento"
+
+#: django_kala/templates/base.html:97
+msgid "View profile and more"
+msgstr "Ver perfil y más"
+
+#: django_kala/templates/base.html:102
+msgid "Signed in as"
+msgstr "Inició sesión como"
+
+#: django_kala/templates/base.html:105
+msgid "Your Profile"
+msgstr "Su Perfil"
+
+#: django_kala/templates/base.html:106
+msgid "Help"
+msgstr "Ayuda"
+
+#: django_kala/templates/base.html:108
+msgid "Sign Out"
+msgstr "Cerrar sesión"
+
+#: django_kala/templates/base.html:122
+#: projects/templates/projects/projects.html:8
+msgid "Projects"
+msgstr "Proyectos"
+
+#: django_kala/templates/base.html:125
+#: organizations/templates/organizations/organizations.html:8
+#: projects/templates/projects/settings/archive.html:55
+#: projects/templates/projects/settings/categories.html:50
+#: projects/templates/projects/settings/details.html:55
+#: projects/templates/projects/settings/edit_category.html:55
+#: projects/templates/projects/settings/manage_access.html:55
+#: projects/templates/projects/settings/new_category.html:55
+#: projects/templates/projects/settings/transfer_ownership.html:50
+msgid "Organizations"
+msgstr "Organizaciones"
+
+#: django_kala/templates/document_upload_form.html:22
+msgid "Description:"
+msgstr "Descripción:"
+
+#: django_kala/templates/document_upload_form.html:29
+msgid "This field is required."
+msgstr "Este campo es requerido."
+
+#: django_kala/templates/document_upload_form.html:36
+msgid "Upload Document"
+msgstr "Subir Documento"
+
+#: django_kala/templates/home.html:8
+msgid "Home"
+msgstr "Página de inicio"
+
+#: django_kala/templates/home.html:17
+msgid "Current Documents"
+msgstr "Documentos actuales"
+
+#: django_kala/templates/home.html:21
+msgid "Type"
+msgstr "Tipo"
+
+#: django_kala/templates/home.html:22
+#: organizations/templates/organizations/settings/manage_access.html:62
+#: projects/templates/documents/settings/manage_access.html:74
+#: projects/templates/projects/settings/categories.html:78
+#: projects/templates/projects/settings/manage_access.html:85
+msgid "Name"
+msgstr "Nombre"
+
+#: django_kala/templates/home.html:23
+msgid "Uploaded by"
+msgstr "Subido por"
+
+#: django_kala/templates/home.html:24
+msgid "Upload date"
+msgstr "Fecha subido"
+
+#: django_kala/templates/home.html:39
+msgid "You have not uploaded any documents."
+msgstr "No ha subido ningún documento."
+
+#: django_kala/templates/home.html:48
+msgid "Your Projects"
+msgstr "Sus Proyectos"
+
+#: django_kala/templates/home.html:60
+msgid "You are not assigned to any projects by this organization."
+msgstr "No esta asignado a ningún proyecto en esta organización."
+
+#: django_kala/templates/search.html:9
+msgid "Search Results"
+msgstr "Resultados de búsqueda"
+
+#: django_kala/templates/search.html:22
+#: projects/templates/projects/project.html:55
+msgid "documents"
+msgstr "documentos"
+
+#: django_kala/templates/search.html:26
+#: projects/templates/projects/project.html:59
+msgid "versions"
+msgstr "versiones"
+
+#: django_kala/templates/search.html:34
+#: projects/templates/projects/project.html:67
+msgid "contributors"
+msgstr "contribuyentes"
+
+#: django_kala/templates/search.html:46
+#: projects/templates/documents/document.html:44
+#: projects/templates/projects/project.html:79
+msgid "Download ZIP"
+msgstr "Descargar ZIP"
+
+#: django_kala/templates/search.html:72
+#: projects/templates/projects/project.html:108
+msgid "Date"
+msgstr "Fecha"
+
+#: django_kala/templates/search.html:99
+msgid "Created on {{ document.date }}"
+msgstr "Creado en {{ document.date }}"
+
+#: django_kala/templates/search.html:101
+msgid "Updated on {{ document.date }}"
+msgstr "Actualizado en {{ document.date }}"
+
+#: django_kala/templates/search.html:114
+msgid "Versions {{ document.documentversion_set.all.count }}"
+msgstr "Versiones  {{ document.documentversion_set.all.count }}"
+
+#: django_kala/templates/search.html:117
+#: projects/templates/projects/project.html:160
+msgid "Download version"
+msgstr "Descargar versión"
+
+#: django_kala/templates/search.html:126
+msgid ""
+"By {{ document_version.user }} on {{ document_version.created|date:"
+"\"SHORT_DATETIME_FORMAT\" }}"
+msgstr ""
+"Por {{ document_version.user }} en {{ document_version.created|date:"
+"\"SHORT_DATETIME_FORMAT\" }}"
+
+#: django_kala/templates/search.html:137
+#: projects/templates/documents/document.html:49
+#: projects/templates/projects/project.html:183
+msgid "New version"
+msgstr "Nueva versión"
+
+#: django_kala/templates/search.html:142
+#: projects/templates/documents/document.html:95
+#: projects/templates/projects/project.html:188
+msgid "There are no documents uploaded for this project."
+msgstr "No hay ningún documento subido para este proyecto."
+
+#: django_kala/templatetags/kala_tags.py:11
+msgid "Lost in translation"
+msgstr "Perdido en la traducción"
+
+#: organizations/templates/organizations/new_organization.html:8
+msgid "New Organization"
+msgstr "Nueva Organización"
+
+#: organizations/templates/organizations/new_organization.html:100
+msgid "Create ogranization"
+msgstr "Crear organización"
+
+#: organizations/templates/organizations/organizations.html:48
+msgid "There are no organizations. Please add one with the button above."
+msgstr ""
+"No existen organizaciones. Por favor agregue una con el botón de arriba."
+
+#: organizations/templates/organizations/settings/details.html:34
+#: organizations/templates/organizations/settings/manage_access.html:34
+#: projects/templates/documents/settings/archive.html:46
+#: projects/templates/documents/settings/details.html:46
+#: projects/templates/documents/settings/manage_access.html:46
+#: projects/templates/projects/settings/archive.html:45
+#: projects/templates/projects/settings/categories.html:40
+#: projects/templates/projects/settings/details.html:45
+#: projects/templates/projects/settings/edit_category.html:45
+#: projects/templates/projects/settings/manage_access.html:45
+#: projects/templates/projects/settings/new_category.html:45
+#: projects/templates/projects/settings/transfer_ownership.html:40
+msgid "Archive"
+msgstr "Archivar"
+
+#: organizations/templates/organizations/settings/details.html:38
+#: organizations/templates/organizations/settings/manage_access.html:38
+#: projects/templates/documents/settings/archive.html:50
+#: projects/templates/documents/settings/details.html:50
+#: projects/templates/documents/settings/manage_access.html:50
+#: projects/templates/projects/settings/archive.html:49
+#: projects/templates/projects/settings/categories.html:44
+#: projects/templates/projects/settings/details.html:49
+#: projects/templates/projects/settings/edit_category.html:49
+#: projects/templates/projects/settings/manage_access.html:49
+#: projects/templates/projects/settings/new_category.html:49
+#: projects/templates/projects/settings/transfer_ownership.html:44
+msgid "People"
+msgstr "Personas"
+
+#: organizations/templates/organizations/settings/details.html:40
+#: organizations/templates/organizations/settings/manage_access.html:40
+#: organizations/templates/organizations/settings/manage_access.html:108
+#: projects/templates/documents/settings/archive.html:52
+#: projects/templates/documents/settings/details.html:53
+#: projects/templates/documents/settings/manage_access.html:53
+#: projects/templates/documents/settings/manage_access.html:120
+#: projects/templates/projects/settings/archive.html:51
+#: projects/templates/projects/settings/categories.html:46
+#: projects/templates/projects/settings/details.html:51
+#: projects/templates/projects/settings/edit_category.html:51
+#: projects/templates/projects/settings/manage_access.html:51
+#: projects/templates/projects/settings/manage_access.html:131
+#: projects/templates/projects/settings/new_category.html:51
+#: projects/templates/projects/settings/transfer_ownership.html:46
+msgid "Manage access"
+msgstr "Manejar acceso"
+
+#: organizations/templates/organizations/settings/manage_access.html:63
+msgid "Create projects"
+msgstr "Crear proyectos"
+
+#: organizations/templates/organizations/settings/manage_access.html:64
+msgid "Manage organization"
+msgstr "Manejar organización"
+
+#: organizations/templates/organizations/settings/manage_access.html:65
+msgid "Delete organization"
+msgstr "Borrar organización"
+
+#: organizations/views/invite_user.py:30
+msgid "You do not have permission to invite users to this organization."
+msgstr "No tiene permiso para invitar usuarios a esta organización."
+
+#: organizations/views/new_organization.py:22
+msgid "You do not have permission to create a new organization."
+msgstr "No tiene permiso para crear una nueva organización."
+
+#: organizations/views/new_organization.py:29
+msgid "The organization has been saved."
+msgstr "Esta organización ha sido guardada."
+
+#: organizations/views/settings/details.py:27
+msgid "You do not have permission to change this organization."
+msgstr "No tiene permiso de cambiar esta organización."
+
+#: organizations/views/settings/details.py:34
+msgid "The organization has been updated."
+msgstr "Esta organización ha sido actualizada."
+
+#: organizations/views/settings/manage_access.py:31
+#: projects/views/documents/settings/details.py:33
+#: projects/views/documents/settings/manage_access.py:36
+#: projects/views/projects/settings/categories.py:59
+#: projects/views/projects/settings/details.py:28
+#: projects/views/projects/settings/manage_access.py:28
+#: projects/views/projects/settings/transfer_ownership.py:28
+msgid "You do not have permission to edit this project"
+msgstr "No tiene permiso de editar este proyecto."
+
+#: organizations/views/settings/manage_access.py:44
+#: projects/views/documents/settings/manage_access.py:50
+#: projects/views/projects/settings/manage_access.py:41
+msgid "The permissions have been updated."
+msgstr "Los permisos han sido actualizados."
+
+#: projects/forms/projects/new_project.py:21
+msgid "Project name"
+msgstr "Nombre del Proyecto"
+
+#: projects/forms/projects/new_project.py:24
+msgid "Comma separated tags"
+msgstr "Etiqueta separada por comas"
+
+#: projects/templates/documents/document.html:21
+#: projects/templates/documents/invite_user.html:24
+#: projects/templates/documents/settings/archive.html:21
+#: projects/templates/documents/settings/details.html:21
+#: projects/templates/documents/settings/manage_access.html:22
+msgid "Versions"
+msgstr "Versiones"
+
+#: projects/templates/documents/document.html:52
+msgid "You do not have permission to create new versions for this document."
+msgstr "No tiene permiso de crear nuevas versiones para este documento. "
+
+#: projects/templates/documents/new_document.html:12
+msgid "New Document"
+msgstr "Nuevo Documento"
+
+#: projects/templates/documents/new_document.html:68
+msgid "Create document"
+msgstr "Crear documento"
+
+#: projects/templates/documents/new_document.html:76
+#: projects/templates/documents/new_version.html:58
+msgid "Uploading document"
+msgstr "Subiendo documento"
+
+#: projects/templates/documents/new_document.html:79
+#: projects/templates/documents/new_version.html:61
+msgid "Please wait while your document is being uploaded"
+msgstr "Por favor espere mientras su documento sube"
+
+#: projects/templates/documents/new_version.html:11
+msgid "New Version"
+msgstr "Nueva Versión"
+
+#: projects/templates/documents/new_version.html:50
+msgid "Create version"
+msgstr "Crear versión"
+
+#: projects/templates/documents/settings/archive.html:43
+#: projects/templates/documents/settings/details.html:42
+#: projects/templates/documents/settings/manage_access.html:43
+msgid "Document"
+msgstr "Documento"
+
+#: projects/templates/documents/settings/archive.html:62
+#: projects/templates/projects/settings/archive.html:73
+msgid "Re-enter projects name to archive the project"
+msgstr "Re-ingresar el nombre del proyecto para archivarlo"
+
+#: projects/templates/documents/settings/archive.html:66
+msgid "Archive document"
+msgstr "Archivar documento"
+
+#: projects/templates/documents/settings/manage_access.html:75
+msgid "Create versions"
+msgstr "Crear versiones"
+
+#: projects/templates/documents/settings/manage_access.html:76
+msgid "Manage document"
+msgstr "Manejar documento"
+
+#: projects/templates/documents/settings/manage_access.html:77
+msgid "Delete document"
+msgstr "Borrar documento"
+
+#: projects/templates/projects/includes/project_search_bar.html:5
+msgid "Project documents"
+msgstr "Documentos del Proyecto"
+
+#: projects/templates/projects/includes/project_search_bar.html:7
+msgid "Search"
+msgstr "Buscar"
+
+#: projects/templates/projects/invite_user.html:23
+#: projects/templates/projects/project.html:23
+#: projects/templates/projects/settings/archive.html:19
+#: projects/templates/projects/settings/categories.html:19
+#: projects/templates/projects/settings/details.html:19
+#: projects/templates/projects/settings/edit_category.html:19
+#: projects/templates/projects/settings/manage_access.html:19
+#: projects/templates/projects/settings/new_category.html:19
+#: projects/templates/projects/settings/transfer_ownership.html:19
+msgid "Documents"
+msgstr "Documentos"
+
+#: projects/templates/projects/new_project.html:8
+msgid "New Project"
+msgstr "Nuevo Proyecto"
+
+#: projects/templates/projects/new_project.html:65
+msgid "Create project"
+msgstr "Crear proyecto"
+
+#: projects/templates/projects/project.html:63
+msgid "categories"
+msgstr "categorías"
+
+#: projects/templates/projects/project.html:88
+msgid "No Filter"
+msgstr "No hay filtro"
+
+#: projects/templates/projects/project.html:119
+msgid "You do not have permission to create new documents for this project."
+msgstr "No tiene permiso de crear nuevos documentos para este proyecto."
+
+#: projects/templates/projects/project.html:142
+#, fuzzy, python-format
+#| msgid "Created on {{ document.date }}"
+msgid "Created on %(document.date)s"
+msgstr "Creado en {{ document.date }}"
+
+#: projects/templates/projects/project.html:144
+#, fuzzy, python-format
+#| msgid "Updated on {{ document.date }}"
+msgid "Updated on %(document.date)s"
+msgstr "Actualizado en {{ document.date }}"
+
+#: projects/templates/projects/project.html:157
+#, fuzzy, python-format
+#| msgid "Versions {{ document.documentversion_set.all.count }}"
+msgid "Versions %(document.documentversion_set.all.count)s"
+msgstr "Versiones  {{ document.documentversion_set.all.count }}"
+
+#: projects/templates/projects/settings/archive.html:42
+#: projects/templates/projects/settings/categories.html:37
+#: projects/templates/projects/settings/details.html:42
+#: projects/templates/projects/settings/edit_category.html:42
+#: projects/templates/projects/settings/manage_access.html:42
+#: projects/templates/projects/settings/new_category.html:42
+#: projects/templates/projects/settings/transfer_ownership.html:37
+msgid "Project"
+msgstr "Proyecto"
+
+#: projects/templates/projects/settings/archive.html:57
+#: projects/templates/projects/settings/categories.html:52
+#: projects/templates/projects/settings/details.html:57
+#: projects/templates/projects/settings/edit_category.html:57
+#: projects/templates/projects/settings/manage_access.html:57
+#: projects/templates/projects/settings/new_category.html:57
+#: projects/templates/projects/settings/transfer_ownership.html:52
+#: projects/templates/projects/settings/transfer_ownership.html:81
+msgid "Transfer ownership"
+msgstr "Transferir propiedad"
+
+#: projects/templates/projects/settings/archive.html:61
+#: projects/templates/projects/settings/categories.html:56
+#: projects/templates/projects/settings/details.html:61
+#: projects/templates/projects/settings/edit_category.html:61
+#: projects/templates/projects/settings/manage_access.html:61
+#: projects/templates/projects/settings/new_category.html:61
+#: projects/templates/projects/settings/transfer_ownership.html:56
+msgid "Categories"
+msgstr "Categorías"
+
+#: projects/templates/projects/settings/archive.html:63
+#: projects/templates/projects/settings/categories.html:58
+#: projects/templates/projects/settings/details.html:63
+#: projects/templates/projects/settings/edit_category.html:63
+#: projects/templates/projects/settings/manage_access.html:63
+#: projects/templates/projects/settings/new_category.html:63
+#: projects/templates/projects/settings/transfer_ownership.html:58
+msgid "Manage categories"
+msgstr "Manejar categorías"
+
+#: projects/templates/projects/settings/archive.html:64
+#: projects/templates/projects/settings/categories.html:59
+#: projects/templates/projects/settings/details.html:64
+#: projects/templates/projects/settings/edit_category.html:64
+#: projects/templates/projects/settings/manage_access.html:64
+#: projects/templates/projects/settings/new_category.html:64
+#: projects/templates/projects/settings/transfer_ownership.html:59
+msgid "New category"
+msgstr "Nueva categoría"
+
+#: projects/templates/projects/settings/archive.html:74
+msgid "Project Name"
+msgstr "Nombre del Proyecto"
+
+#: projects/templates/projects/settings/archive.html:77
+msgid "Archive project"
+msgstr "Archivar proyecto"
+
+#: projects/templates/projects/settings/categories.html:79
+#: projects/templates/projects/settings/categories.html:91
+msgid "Edit"
+msgstr "Editar"
+
+#: projects/templates/projects/settings/categories.html:80
+#: projects/templates/projects/settings/categories.html:95
+msgid "Delete"
+msgstr "Borrar"
+
+#: projects/templates/projects/settings/categories.html:100
+msgid "There are no categories for this project."
+msgstr "No existen categorías para este proyecto."
+
+#: projects/templates/projects/settings/categories.html:110
+msgid "Delete Category"
+msgstr "Borrar Categoría"
+
+#: projects/templates/projects/settings/categories.html:113
+msgid "Are you sure that you want to delete this category?"
+msgstr "¿Está seguro/a que desea borrar esta categoría?"
+
+#: projects/templates/projects/settings/categories.html:118
+#: projects/templates/projects/settings/transfer_ownership.html:94
+msgid "No"
+msgstr "No"
+
+#: projects/templates/projects/settings/categories.html:122
+#: projects/templates/projects/settings/transfer_ownership.html:98
+msgid "Yes"
+msgstr "Sí"
+
+#: projects/templates/projects/settings/edit_category.html:100
+msgid "Edit category"
+msgstr "Editar categoría"
+
+#: projects/templates/projects/settings/manage_access.html:86
+msgid "Create documents"
+msgstr "Crear documentos"
+
+#: projects/templates/projects/settings/manage_access.html:87
+msgid "Manage people"
+msgstr "Manejar personas"
+
+#: projects/templates/projects/settings/manage_access.html:88
+msgid "Delete documents"
+msgstr "Borrar documentos"
+
+#: projects/templates/projects/settings/new_category.html:100
+msgid "Create category"
+msgstr "Crear categoría"
+
+#: projects/templates/projects/settings/transfer_ownership.html:86
+msgid "Transfer Project Ownership"
+msgstr "Transferir Propiedad del Proyecto"
+
+#: projects/templates/projects/settings/transfer_ownership.html:89
+msgid ""
+"Are you sure that you want to transfer this project to another organization?"
+msgstr "¿Está seguro/a que desea tranferir este proyecto a otra organización?"
+
+#: projects/views/documents/document.py:38
+#: projects/views/documents/document.py:54
+#: projects/views/documents/download.py:23
+#: projects/views/documents/invite_user.py:41
+msgid "You do not have permissions to view this document."
+msgstr "No tiene permiso de ver este documento."
+
+#: projects/views/documents/new_document.py:29
+msgid "You do not have permission to create a new document for this project."
+msgstr "No tiene permiso de crear un nuevo documento para este proyecto."
+
+#: projects/views/documents/new_document.py:50
+msgid "The document has been saved."
+msgstr "El documento ha sido guardado."
+
+#: projects/views/documents/new_version.py:32
+msgid "You do not have permission to create a new version for this document."
+msgstr "No tiene permiso de crear una nueva versión para este documento."
+
+#: projects/views/documents/new_version.py:49
+msgid "The version has been saved."
+msgstr "La versión ha sido guardada. "
+
+#: projects/views/documents/settings/archive.py:32
+msgid "You do not have permission to archive this document"
+msgstr "No tiene permiso para archivar este documento"
+
+#: projects/views/documents/settings/details.py:43
+msgid "The document has been updated."
+msgstr "El documento ha sido guardado."
+
+#: projects/views/projects/new_project.py:23
+msgid "You do not have permissions to create projects."
+msgstr "No tiene permiso de crear proyectos."
+
+#: projects/views/projects/new_project.py:35
+msgid "The project has been saved."
+msgstr "El proyecto ha sido guardado."
+
+#: projects/views/projects/settings/archive.py:25
+msgid "You do not have permission to archive this project"
+msgstr "No tiene permiso para archivar este proyecto"
+
+#: projects/views/projects/settings/categories.py:35
+msgid "You do not have permission to delete this category."
+msgstr "No tiene permiso para borrar esta categoría."
+
+#: projects/views/projects/settings/categories.py:39
+msgid "The category has been deleted."
+msgstr "La categoría ha sido borrada."
+
+#: projects/views/projects/settings/categories.py:67
+msgid "The category has been saved."
+msgstr "La categoría ha sido guardada."
+
+#: projects/views/projects/settings/categories.py:91
+msgid "The category has been updated."
+msgstr "La categoría ha sido actualizada."
+
+#: projects/views/projects/settings/details.py:38
+msgid "The project has been updated."
+msgstr "El proyecto ha sido actualizado."
+
+#: projects/views/projects/settings/transfer_ownership.py:36
+msgid "The project has been transferred."
+msgstr "El proyecto ha sido transferido."
